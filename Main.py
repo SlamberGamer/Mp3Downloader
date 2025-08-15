@@ -21,7 +21,7 @@ class ExampleApp(QtWidgets.QMainWindow, Mp3Gui2.Ui_MainWindow):
         super(self.__class__, self).__init__()
         self.setupUi(self)
         self.pushButton.clicked.connect(self.run)
-        self.textEdit_2.setText("utube playlist only")
+        self.textEdit_2.setText("YouTube playlist only")
         self.textEdit_3.setText("C:/Users/User/Desktop/")
 
     def process_all_gui_events():
